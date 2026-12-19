@@ -10,10 +10,9 @@ function App() {
       <Header />
       <main>
         <div className="courses" id="courses">
-          <CourseCard {...courses[0]} />
-          <CourseCard {...courses[1]} />
-          <CourseCard {...courses[2]} />
-          <CourseCard {...courses[3]} />
+          {courses.map((course) => (
+            <CourseCard key={course.id} {...course} />
+          ))}
         </div>
       </main>
       <Footer />

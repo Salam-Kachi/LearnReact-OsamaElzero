@@ -1,5 +1,6 @@
 const courses = [
   {
+    id: 1,
     title: "HTML",
     lessons: 30,
     price: 0,
@@ -7,6 +8,7 @@ const courses = [
     isSpecial: false,
   },
   {
+    id: 2,
     title: "CSS",
     lessons: 44,
     price: 25,
@@ -14,6 +16,7 @@ const courses = [
     isSpecial: true,
   },
   {
+    id: 3,
     title: "JS",
     lessons: 50,
     price: 0,
@@ -21,11 +24,28 @@ const courses = [
     isSpecial: false,
   },
   {
+    id: 4,
     title: "Reactjs",
     lessons: 60,
     price: 0,
     challanges: "No",
     isSpecial: false,
+  },
+  {
+    id: 5,
+    title: "PHP",
+    lessons: 50,
+    price: 20,
+    challanges: "Yes",
+    isSpecial: true,
+  },
+  {
+    id: 6,
+    title: "GitHub",
+    lessons: 30,
+    price: 15,
+    challanges: "No",
+    isSpecial: true,
   },
 ];
 
