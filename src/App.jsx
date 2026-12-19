@@ -12,19 +12,19 @@ function App() {
           <CourseCard
             title="HTML"
             lessons={30}
-            price={100}
+            price={15}
             challanges="Yes"
             isSpecial={true}
           />
           <CourseCard
             title="CSS"
             lessons={44}
-            price={200}
+            price={25}
             challanges="No"
             isSpecial={true}
           />
-          <CourseCard title="JS" lessons={50} price={300} challanges="Yes" />
-          <CourseCard title="Reactjs" lessons={60} price={400} />
+          <CourseCard title="JS" lessons={50} price={0} challanges="Yes" />
+          <CourseCard title="Reactjs" lessons={60} price={0} />
         </div>
       </main>
       <Footer />

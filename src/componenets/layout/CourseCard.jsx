@@ -10,15 +10,20 @@ function CourseCard({
   return (
     <>
       <div className="course-card">
-        <h1>Course Name is: {title}</h1>
-        <h3>
-          {" "}
-          {lessons === undefined
-            ? "This Course Has No Lessons"
-            : `Course Lessons Number is : ${lessons}`}
-        </h3>
-        <p className="price">{price === 0 ? "Free" : `${price} EGP`}</p>
-        <p>{challanges === "Yes" ? "Has Challanges" : "No Challanges"}</p>
+        <h3>{title}</h3>
+        <p className="lessons-count">
+          {lessons === undefined ? "No Lessons" : `Lessons Count : ${lessons}`}
+        </p>
+        <div className="info">
+          {price === 0 ? (
+            <span className="free">Free</span>
+          ) : (
+            <span>{price} EGP</span>
+          )}
+          <span>
+            {challanges === "Yes" ? "Has Challanges" : "No Challanges"}
+          </span>
+        </div>
         {isSpecial && <span className="special">Special</span>}
       </div>
     </>
