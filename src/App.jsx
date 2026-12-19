@@ -2,6 +2,7 @@ import "./App.css";
 import CourseCard from "./componenets/layout/CourseCard";
 import Header from "./componenets/layout/Header";
 import Footer from "./componenets/layout/Footer";
+import courses from "./data/courses";
 
 function App() {
   return (
@@ -9,22 +10,10 @@ function App() {
       <Header />
       <main>
         <div className="courses" id="courses">
-          <CourseCard
-            title="HTML"
-            lessons={30}
-            price={15}
-            challanges="Yes"
-            isSpecial={true}
-          />
-          <CourseCard
-            title="CSS"
-            lessons={44}
-            price={25}
-            challanges="No"
-            isSpecial={true}
-          />
-          <CourseCard title="JS" lessons={50} price={0} challanges="Yes" />
-          <CourseCard title="Reactjs" lessons={60} price={0} />
+          <CourseCard {...courses[0]} />
+          <CourseCard {...courses[1]} />
+          <CourseCard {...courses[2]} />
+          <CourseCard {...courses[3]} />
         </div>
       </main>
       <Footer />
