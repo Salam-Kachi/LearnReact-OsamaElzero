@@ -6,7 +6,11 @@ function CourseCard({
   price = 0,
   challanges,
   isSpecial = false,
+  children,
 }) {
+  function showCourseTitle() {
+    console.log(`Course Title is: ${title}`);
+  }
   return (
     <>
       <div className="course-card">
@@ -25,6 +29,10 @@ function CourseCard({
           </span>
         </div>
         {isSpecial && <span className="special">Special</span>}
+        <button type="button" onClick={showCourseTitle}>
+          Click To Show Course Name
+        </button>
+        {children}
       </div>
     </>
   );

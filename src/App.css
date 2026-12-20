@@ -3,7 +3,20 @@
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 22px;
 }
+.courses-stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 
+  margin-bottom: 20px;
+}
+.courses-stat .stat {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+}
 @media (max-width: 850px) {
   .courses {
     grid-template-columns: repeat(2, minmax(0, 1fr));

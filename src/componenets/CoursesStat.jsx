@@ -1,3 +1,4 @@
+import "../App.css";
 function Stat({ courses }) {
   const totalCourses = courses.length;
   const freeCourses = courses.filter((course) => {
@@ -9,9 +10,18 @@ function Stat({ courses }) {
 
   return (
     <div className="courses-stat">
-      <div>Total Courses: {totalCourses}</div>
-      <div>Free Courses: {freeCourses}</div>
-      <div>Special Courses: {specialCourses}</div>
+      <div className="stat">
+        {totalCourses}
+        <span>Total Courses</span>
+      </div>
+      <div className="stat">
+        {freeCourses}
+        <span>Free Courses</span>
+      </div>
+      <div className="stat">
+        {specialCourses}
+        <span>Special Courses</span>
+      </div>
     </div>
   );
 }
