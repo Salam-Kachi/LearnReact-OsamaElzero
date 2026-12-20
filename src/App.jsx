@@ -3,26 +3,23 @@ import CourseCard from "./componenets/layout/CourseCard";
 import Header from "./componenets/layout/Header";
 import Footer from "./componenets/layout/Footer";
 import courses from "./data/courses";
+import Stat from "./componenets/CoursesStat";
 
 function App() {
-  const isSpecialCourse = courses.filter((course) => course.isSpecial);
-  const freeCourses = courses.filter((course) => course.price === 0);
-  const notFreeCourses = courses.filter((course) => course.price > 0);
-  const bigCourses = courses.filter((course) => course.lessons > 100);
-  console.log(bigCourses);
+  // const isSpecialCourse = courses.filter((course) => course.isSpecial);
+  // const freeCourses = courses.filter((course) => course.price === 0);
+  // const notFreeCourses = courses.filter((course) => course.price > 0);
+  // const bigCourses = courses.filter((course) => course.lessons > 100);
   return (
     <>
       <Header />
       <main>
-        {bigCourses.length > 0 ? (
-          <div className="courses" id="courses">
-            {bigCourses.map((course) => (
-              <CourseCard key={course.id} {...course} />
-            ))}
-          </div>
-        ) : (
-          <p>No big courses available.</p>
-        )}
+        <Stat courses={courses} />
+        <div className="courses" id="courses">
+          {courses.map((course) => (
+            <CourseCard key={course.id} {...course} />
+          ))}
+        </div>
       </main>
       <Footer />
     </>
