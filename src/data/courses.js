@@ -18,7 +18,7 @@ const courses = [
   {
     id: 3,
     title: "JS",
-    lessons: 50,
+    lessons: 150,
     price: 0,
     challanges: "Yes",
     isSpecial: false,
@@ -26,7 +26,7 @@ const courses = [
   {
     id: 4,
     title: "Reactjs",
-    lessons: 60,
+    lessons: 160,
     price: 0,
     challanges: "No",
     isSpecial: true,
