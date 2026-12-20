@@ -29,7 +29,7 @@ const courses = [
     lessons: 60,
     price: 0,
     challanges: "No",
-    isSpecial: false,
+    isSpecial: true,
   },
   {
     id: 5,
