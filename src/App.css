@@ -7,7 +7,6 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-
   margin-bottom: 20px;
 }
 .courses-stat .stat {
@@ -16,6 +15,11 @@
   justify-content: center;
   align-items: center;
   font-size: 18px;
+}
+.courses-stat .count {
+  font-size: 22px;
+  font-weight: bold;
+  color: #04bbf9;
 }
 @media (max-width: 850px) {
   .courses {

@@ -11,15 +11,15 @@ function Stat({ courses }) {
   return (
     <div className="courses-stat">
       <div className="stat">
-        {totalCourses}
+        <p className="count">{totalCourses}</p>
         <span>Total Courses</span>
       </div>
       <div className="stat">
-        {freeCourses}
+        <p className="count">{freeCourses}</p>
         <span>Free Courses</span>
       </div>
       <div className="stat">
-        {specialCourses}
+        <p className="count">{specialCourses}</p>
         <span>Special Courses</span>
       </div>
     </div>
