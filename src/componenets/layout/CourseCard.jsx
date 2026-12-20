@@ -8,9 +8,10 @@ function CourseCard({
   isSpecial = false,
   children,
 }) {
-  function showCourseTitle() {
-    console.log(`Course Title is: ${title}`);
+  function showmsg(msg) {
+    console.log(msg);
   }
+
   return (
     <>
       <div className="course-card">
@@ -29,9 +30,14 @@ function CourseCard({
           </span>
         </div>
         {isSpecial && <span className="special">Special</span>}
-        <button type="button" onClick={showCourseTitle}>
-          Click To Show Course Name
-        </button>
+        <div>
+          <button type="button" onClick={() => showmsg("Save Course")}>
+            Save Course
+          </button>
+          <button type="button" onClick={() => showmsg("Share Course")}>
+            Share Course
+          </button>
+        </div>
         {children}
       </div>
     </>
