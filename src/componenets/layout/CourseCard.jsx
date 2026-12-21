@@ -1,6 +1,7 @@
 import "./course-card.css";
 
 function CourseCard({
+  id,
   title,
   lessons,
   price = 0,
@@ -16,9 +17,18 @@ function CourseCard({
     console.log(event.currentTarget.className);
   }
 
+  function cardClicked() {
+    console.log("Card Clicked");
+  }
+
+  function btnClicked(e) {
+    e.stopPropagation();
+    console.log("Button Clicked");
+  }
+
   return (
     <>
-      <div className="course-card">
+      <div className="course-card" id={`card-${id}`} onClick={cardClicked}>
         <h3>{title}</h3>
         <p className="lessons-count">
           {lessons === undefined ? "No Lessons" : `Lessons Count : ${lessons}`}
@@ -35,8 +45,8 @@ function CourseCard({
         </div>
         {isSpecial && <span className="special">Special</span>}
         <div>
-          <button type="button" onClick={showEventInfo} className="show">
-            Show Event Info
+          <button type="button" onClick={btnClicked} className="show">
+            Click
           </button>
         </div>
         {children}
