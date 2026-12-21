@@ -5,9 +5,10 @@
 }
 .courses-stat {
   display: flex;
-  justify-content: space-between;
+  justify-content: space-around;
   align-items: center;
   margin-bottom: 20px;
+  border: 1px solid #e5e7eb;
 }
 .courses-stat .stat {
   display: flex;
@@ -20,6 +21,11 @@
   font-size: 22px;
   font-weight: bold;
   color: #04bbf9;
+}
+.courses-stat .label {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 15px;
 }
 @media (max-width: 850px) {
   .courses {

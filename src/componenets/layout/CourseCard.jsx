@@ -8,8 +8,12 @@ function CourseCard({
   isSpecial = false,
   children,
 }) {
-  function showmsg(msg) {
-    console.log(msg);
+  function showEventInfo(event) {
+    console.log(typeof event);
+    console.log(event.type);
+    console.log(event.currentTarget);
+    console.log(event.currentTarget.textContent);
+    console.log(event.currentTarget.className);
   }
 
   return (
@@ -31,11 +35,8 @@ function CourseCard({
         </div>
         {isSpecial && <span className="special">Special</span>}
         <div>
-          <button type="button" onClick={() => showmsg("Save Course")}>
-            Save Course
-          </button>
-          <button type="button" onClick={() => showmsg("Share Course")}>
-            Share Course
+          <button type="button" onClick={showEventInfo} className="show">
+            Show Event Info
           </button>
         </div>
         {children}

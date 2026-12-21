@@ -41,7 +41,6 @@ a {
 main {
   width: min(100% - 48px, 1120px);
   margin-inline: auto;
-  padding-block: 72px 88px;
 }
 
 @media (max-width: 600px) {
