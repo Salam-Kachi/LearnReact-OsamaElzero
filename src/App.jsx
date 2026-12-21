@@ -4,6 +4,7 @@ import Header from "./componenets/layout/Header";
 import Footer from "./componenets/layout/Footer";
 import courses from "./data/courses";
 import Stat from "./componenets/CoursesStat";
+import Counter from "./componenets/Counter";
 
 function App() {
   // const isSpecialCourse = courses.filter((course) => course.isSpecial);
@@ -20,6 +21,7 @@ function App() {
             <CourseCard key={course.id} {...course} />
           ))}
         </div>
+        <Counter />
       </main>
       <Footer />
     </>
