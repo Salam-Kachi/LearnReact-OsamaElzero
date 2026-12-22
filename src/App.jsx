@@ -20,8 +20,8 @@ function App() {
           {courses.map((course) => (
             <CourseCard key={course.id} {...course} />
           ))}
+          <Counter />
         </div>
-        <Counter />
       </main>
       <Footer />
     </>
