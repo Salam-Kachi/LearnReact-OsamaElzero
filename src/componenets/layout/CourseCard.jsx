@@ -33,7 +33,11 @@ function CourseCard({
         {isSpecial && <span className="special">Special</span>}
 
         {description && (
-          <button type="button" onClick={() => setIsVisible(!isVisible)}>
+          <button
+            className="btn-description"
+            type="button"
+            onClick={() => setIsVisible(!isVisible)}
+          >
             {isVisible ? "Hide Description" : "Show Description"}
           </button>
         )}

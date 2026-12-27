@@ -3,8 +3,8 @@
   min-width: 0;
   min-height: 180px;
   flex-direction: column;
+  border-top: 5px solid rgb(113, 122, 227);
   padding: 10px;
-  border: 1px solid #e5ecee;
   border-radius: 18px;
   background: white;
   box-shadow: 0 8px 24px rgb(22 46 58 / 4%);
@@ -58,6 +58,15 @@ course-card .lessons-count {
   padding: 5px 10px;
   color: white;
   background-color: rgb(8, 175, 30);
+}
+.course-card .btn-description {
+  margin-top: 5px;
+  font-weight: bold;
+  border: none;
+  color: #7373bd;
+  border-radius: 5px;
+  padding: 11px;
+  background-color: #e9dada;
 }
 .course-card .info .free {
   position: absolute;
