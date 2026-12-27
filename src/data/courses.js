@@ -6,6 +6,7 @@ const courses = [
     price: 0,
     challanges: "Yes",
     isSpecial: false,
+    description: "HTML Course Description",
   },
   {
     id: 2,
@@ -14,6 +15,7 @@ const courses = [
     price: 25,
     challanges: "No",
     isSpecial: true,
+    description: "CSS Course Description",
   },
   {
     id: 3,
@@ -22,18 +24,20 @@ const courses = [
     price: 0,
     challanges: "Yes",
     isSpecial: false,
+    description: "JS Course Description",
   },
   {
     id: 4,
-    title: "Reactjs",
+    title: "React",
     lessons: 160,
     price: 0,
     challanges: "No",
     isSpecial: true,
+    description: "ReactJs Course Description",
   },
   {
     id: 5,
-    title: "PHP",
+    title: "Git",
     lessons: 50,
     price: 20,
     challanges: "Yes",
