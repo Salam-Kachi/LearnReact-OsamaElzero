@@ -2,13 +2,12 @@
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  padding: 48px 24px 28px;
+  padding: 20px;
   border-top: 1px solid rgb(255 255 255 / 10%);
   text-align: center;
   color: white;
-  background:
-    radial-gradient(ellipse at 50% 0, rgb(19 169 139 / 22%), transparent 58%),
-    linear-gradient(135deg, #132b38, #172b3a 55%, #102531);
+  background: linear-gradient(135deg, #132b38, #172b3a 55%, #102531);
+  margin-top: 10px;
 }
 
 .site-footer::before,
@@ -26,7 +25,9 @@
 .site-footer::before {
   top: -165px;
   left: calc(50% - 115px);
-  box-shadow: 0 0 0 24px rgb(255 255 255 / 2%), 0 0 0 48px rgb(255 255 255 / 2%);
+  box-shadow:
+    0 0 0 24px rgb(255 255 255 / 2%),
+    0 0 0 48px rgb(255 255 255 / 2%);
 }
 
 .site-footer::after {
